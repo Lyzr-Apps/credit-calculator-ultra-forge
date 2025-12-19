@@ -1,0 +1,73 @@
+{
+  "agent_name": "Cost Calculator Agent",
+  "agent_id": "6945763778787390cded8749",
+  "test_message": "Model tier: GPT-5 Mini, Monthly interactions: 5000, Agent count: 1, Knowledge bases: 1, Tools: 0, RAI required: true, Memory sessions: 100, Input tokens: 500, Output tokens: 300",
+  "expected_purpose": "calculator",
+  "timestamp": "2025-12-19T15:59:17.336427",
+  "is_valid_json": true,
+  "validation_errors": [
+    "Missing 'status' field",
+    "Missing 'result' field",
+    "Missing 'metadata' field (optional but recommended)"
+  ],
+  "actual_response": {
+    "model_tier": "GPT-5 Mini",
+    "monthly_interactions": 5000,
+    "cost_breakdown": {
+      "agents": 1,
+      "knowledge_bases": 1,
+      "tools": 0,
+      "rai_retrievals": 30,
+      "memory_sessions": 100,
+      "token_costs": 400
+    },
+    "per_interaction_cost": 0.185,
+    "monthly_estimate": 950.25,
+    "cost_by_resource": [
+      {
+        "resource": "Agent Interactions",
+        "quantity": 5000,
+        "unit_price": 0.08,
+        "subtotal": 400
+      },
+      {
+        "resource": "Knowledge Base Storage",
+        "quantity": 0.5,
+        "unit_price": 1.5,
+        "subtotal": 0.75
+      },
+      {
+        "resource": "Tool Integrations",
+        "quantity": 0,
+        "unit_price": 0.3,
+        "subtotal": 0
+      },
+      {
+        "resource": "RAI Retrievals",
+        "quantity": 30,
+        "unit_price": 0.06,
+        "subtotal": 1.8
+      },
+      {
+        "resource": "Memory Sessions",
+        "quantity": 100,
+        "unit_price": 0.03,
+        "subtotal": 3
+      },
+      {
+        "resource": "Token Costs (input)",
+        "quantity": 2500,
+        "unit_price": 0.05,
+        "subtotal": 125
+      },
+      {
+        "resource": "Token Costs (output)",
+        "quantity": 1500,
+        "unit_price": 0.15,
+        "subtotal": 225
+      }
+    ],
+    "recommendations": "Reduce output tokens where possible, minimize unnecessary RAI retrievals, and review memory session count for optimization. Consider if GPT-5 Nano meets requirements for further savings."
+  },
+  "raw_response": "{\n  \"model_tier\": \"GPT-5 Mini\",\n  \"monthly_interactions\": 5000,\n  \"cost_breakdown\": {\n    \"agents\": 1,\n    \"knowledge_bases\": 1,\n    \"tools\": 0,\n    \"rai_retrievals\": 30,\n    \"memory_sessions\": 100,\n    \"token_costs\": 400\n  },\n  \"per_interaction_cost\": 0.185,\n  \"monthly_estimate\": 950.25,\n  \"cost_by_resource\": [\n    {\"resource\": \"Agent Interactions\", \"quantity\": 5000, \"unit_price\": 0.08, \"subtotal\": 400},\n    {\"resource\": \"Knowledge Base Storage\", \"quantity\": 0.5, \"unit_price\": 1.5, \"subtotal\": 0.75},\n    {\"resource\": \"Tool Integrations\", \"quantity\": 0, \"unit_price\": 0.3, \"subtotal\": 0},\n    {\"resource\": \"RAI Retrievals\", \"quantity\": 30, \"unit_price\": 0.06, \"subtotal\": 1.8},\n    {\"resource\": \"Memory Sessions\", \"quantity\": 100, \"unit_price\": 0.03, \"subtotal\": 3},\n    {\"resource\": \"Token Costs (input)\", \"quantity\": 2500, \"unit_price\": 0.05, \"subtotal\": 125},\n    {\"resource\": \"Token Costs (output)\", \"quantity\": 1500, \"unit_price\": 0.15, \"subtotal\": 225}\n  ],\n  \"recommendations\": \"Reduce output tokens where possible, minimize unnecessary RAI retrievals, and review memory session count for optimization. Consider if GPT-5 Nano meets requirements for further savings.\"\n}"
+}

@@ -1,0 +1,30 @@
+{
+  "agent_name": "Architecture Analyzer Agent",
+  "agent_id": "6945762ed9c1eef9bdbd43ec",
+  "test_message": "I need a customer support chatbot with knowledge base for product documentation",
+  "expected_purpose": "analyzer",
+  "timestamp": "2025-12-19T15:59:11.152074",
+  "is_valid_json": true,
+  "validation_errors": [
+    "Missing 'status' field",
+    "Missing 'result' field",
+    "Missing 'metadata' field (optional but recommended)"
+  ],
+  "actual_response": {
+    "agent_count": 1,
+    "agent_types": [
+      "single"
+    ],
+    "knowledge_bases": 1,
+    "tools": [],
+    "rai_required": true,
+    "memory_sessions": 1,
+    "estimated_tokens_per_interaction": {
+      "input_tokens": 400,
+      "output_tokens": 600
+    },
+    "complexity_level": "simple",
+    "architecture_description": "A single agent acting as a customer support chatbot that leverages one knowledge base containing product documentation and uses retrieval augmented insights for accurate responses."
+  },
+  "raw_response": "{\n  \"agent_count\": 1,\n  \"agent_types\": [\"single\"],\n  \"knowledge_bases\": 1,\n  \"tools\": [],\n  \"rai_required\": true,\n  \"memory_sessions\": 1,\n  \"estimated_tokens_per_interaction\": {\n    \"input_tokens\": 400,\n    \"output_tokens\": 600\n  },\n  \"complexity_level\": \"simple\",\n  \"architecture_description\": \"A single agent acting as a customer support chatbot that leverages one knowledge base containing product documentation and uses retrieval augmented insights for accurate responses.\"\n}"
+}
